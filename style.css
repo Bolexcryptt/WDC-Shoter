@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background-color: white;
+  color: red;
+}
+
+h1, h2 {
+  color: red;
+}
+
+.social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.telegram { background-color: #0088cc; }
+.telegram:hover { transform: scale(1.1); }
+
+.x { background-color: #000000; }
+.x:hover { transform: scale(1.1); }
+
+.youtube { background-color: #ff0000; }
+.youtube:hover { transform: scale(1.1); }
+
+.images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.images img {
+  width: 250px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 2s ease-in;
+}
+
+.slide-in {
+  animation: slideIn 2s ease-out;
+}
+
+.zoom-in {
+  animation: zoomIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.info {
+  margin: 40px auto;
+  max-width: 600px;
+  padding: 20px;
+  border: 2px solid red;
+  border-radius: 8px;
+  background-color: #fff5f5;
+}
